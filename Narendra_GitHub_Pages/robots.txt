@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://narendra1012.github.io/sitemap.xml
